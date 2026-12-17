@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L &amp; A Original Gadgets — Davao Direct Supplier</title>
+  <meta name="description"
+    content="Mindanao's trusted direct supplier for authentic on-hand laptops, desktop PC sets, monitors, smart TVs, printers, and peripherals across 5 Mindanao branches." />
+  <link rel="icon" type="image/jpeg" href="public/assets/L&A logo.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var override = localStorage.getItem('la_customer_theme_override');
+        var storeDefault = localStorage.getItem('la_store_default_theme') || 'light';
+        var theme = (override === 'light' || override === 'dark') ? override : storeDefault;
+        if (theme === 'dark') {
+          document.documentElement.classList.add('dark');
+          document.documentElement.dataset.theme = 'dark';
+        } else {
+          document.documentElement.classList.remove('dark');
+          document.documentElement.dataset.theme = 'light';
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+
+<body class="bg-surface text-on-surface antialiased">
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>
